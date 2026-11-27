@@ -54,11 +54,16 @@ py241/
     └── fast_api/           # API ejemplo con FastAPI
 ```
 
-## 🛠️ Requisitos
+## 🛠️ Requisitos y entorno
 
-- Python 3.8+
-- Jupyter Notebook
-- Dependencias específicas en cada proyecto (ver `requirements.txt`)
+El entorno de trabajo es **GitHub Codespaces** o un [contenedor de desarrollo](https://containers.dev/) de *Visual Studio Code*, con *Python* 3.12 y las dependencias fijadas en `requirements.txt`. *Jupyter* corre dentro del contenedor. No se usa una máquina virtual.
+
+1. En la página del repositorio, el menú **Code** permite crear un *Codespace*.
+2. En *VS Code*, abre el proyecto y elige **Reopen in Container**.
+
+También puedes clonar el repositorio, crear un entorno virtual e instalar `requirements.txt`.
+
+La API de ejemplo `src/abc_alumnos/` lee `SECRET_KEY` y `SECURITY_PASSWORD_SALT` de variables de entorno (no van en el código). Copia `.env.example` a `.env` y trabaja con esa copia; `.env` no se confirma. Los valores de la plantilla son de muestra, solo para la lección.
 
 ## 📚 Recursos Adicionales
 
