@@ -1,7 +1,7 @@
 # Valida la estructura JSON de los cuadernos (nbformat).
 # No se compilan ni se ejecutan: hay celdas con SyntaxError o indentación
 # incompleta a propósito, otras necesitan un servidor local (FastAPI/uvicorn)
-# o credenciales, y aún no llevan la etiqueta raises-exception de py311.
+# o credenciales, y aún no llevan la etiqueta raises-exception de py301.
 
 name: Notebooks Smoke Test
 
