@@ -1,6 +1,6 @@
 apiflask
 flask-SQLAlchemy
-flask-user
+flask-login
 psycopg2-binary
 SQLAlchemy
 email-validator

@@ -127,3 +127,7 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+# Salidas locales de los cuadernos y bases de la API de ejemplo
+alumno.json
+archivo.yaml
+src/**/*.db

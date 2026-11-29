@@ -1,5 +1,9 @@
 from flask_sqlalchemy import SQLAlchemy
-from flask_user import UserMixin
+from flask_login import UserMixin
+
+# Flask-User fue retirado de PyPI. Flask-Login aporta el mismo UserMixin
+# (is_active, get_id, etc.) que usa el modelo de usuario de este ejemplo.
+# La autenticación del ejemplo sigue siendo el flujo por sesión en auth/.
 
 db = SQLAlchemy()
 

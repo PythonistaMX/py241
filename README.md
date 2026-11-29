@@ -63,6 +63,8 @@ El entorno de trabajo es **GitHub Codespaces** o un [contenedor de desarrollo](h
 
 También puedes clonar el repositorio, crear un entorno virtual e instalar `requirements.txt`.
 
+La API de ejemplo ya no usa `flask-user` (el paquete fue retirado de PyPI). El modelo de usuario usa `UserMixin` de *Flask-Login*; el flujo de autenticación del ejemplo sigue basado en la sesión, en `auth/`.
+
 La API de ejemplo `src/abc_alumnos/` lee `SECRET_KEY` y `SECURITY_PASSWORD_SALT` de variables de entorno (no van en el código). Copia `.env.example` a `.env` y trabaja con esa copia; `.env` no se confirma. Los valores de la plantilla son de muestra, solo para la lección.
 
 ## 📚 Recursos Adicionales
