@@ -14,6 +14,8 @@ Curso completo sobre diseño, desarrollo y consumo de APIs modernas utilizando P
 - **07. Swagger Tools** - Herramientas para documentación de APIs
 - **08. Postman** - Testing y desarrollo de APIs
 
+El cuaderno `00_cliente_api.ipynb` es el **cierre del curso**: se trabaja al final, no al inicio. El nombre del archivo no cambia.
+
 ### Desarrollo con Python
 - **09. El paquete requests** - Cliente HTTP para Python
 - **10. La clase requests.Session** - Manejo avanzado de sesiones
@@ -21,8 +23,10 @@ Curso completo sobre diseño, desarrollo y consumo de APIs modernas utilizando P
 - **12. Introducción a YAML** - Formato alternativo de configuración
 - **14. Tipado estricto con Python** - Type hints y validación
 - **15. FastAPI** - Framework moderno para crear APIs
-- **16. Cliente API** - Desarrollo de clientes para consumir APIs
 - **17. GraphQL** - APIs basadas en queries
+
+### Cierre del curso
+- **00. Cliente de la API** (`00_cliente_api.ipynb`) - Se trabaja al final. Integra *requests* (09), `Session` (10), YAML (12) y *OpenAPI* (04 y 15).
 
 ## 🚀 Proyectos de Ejemplo
 
