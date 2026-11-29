@@ -44,6 +44,7 @@ def crea_alumno(cuenta, data):
 @abc_alumnos.put("/<int:cuenta>")
 @abc_alumnos.output(AlumnoSchema)
 @abc_alumnos.input(AlumnoInSchema, arg_name='data')
+@login_required
 def sustituye_alumno(cuenta, data):
     alumno = Alumno.query.get_or_404(cuenta)
     db.session.delete(alumno)
