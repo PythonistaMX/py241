@@ -28,7 +28,7 @@ def vuelca_base(skip: int = 0, limit: int = 100, db: Session = Depends(get_db)):
 def post_alumno(cuenta, candidato: schemas.InAlumno, db: Session = Depends(get_db)):
     alumno = crud.get_alumno(db=db, cuenta=cuenta)
     if alumno:
-        raise HTTPException(status_code=400, detail="Recurso existente")
+        raise HTTPException(status_code=409, detail="Recurso existente")
     return crud.post_alumno(db=db, cuenta=cuenta, candidato=candidato)
 
 @app.get("/api/{cuenta}", response_model=schemas.Alumno)

@@ -17,7 +17,7 @@ def test_crear_alumno_con_datos_validos_devuelve_200(cliente, datos_nuevo_alumno
     assert respuesta.json()["nombre"] == cuerpo["nombre"]
 
 
-def test_crear_alumno_con_cuenta_duplicada_devuelve_400(
+def test_crear_alumno_con_cuenta_duplicada_devuelve_409(
     cliente, alumno_existente, datos_nuevo_alumno
 ):
     # Preparar
@@ -27,7 +27,7 @@ def test_crear_alumno_con_cuenta_duplicada_devuelve_400(
     respuesta = cliente.post(f"/api/{cuenta}", json=datos_nuevo_alumno)
 
     # Verificar
-    assert respuesta.status_code == 400
+    assert respuesta.status_code == 409
     assert respuesta.json()["detail"] == "Recurso existente"
 
 
