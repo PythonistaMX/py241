@@ -54,8 +54,8 @@ def test_crear_alumno_con_dato_invalido_devuelve_422(
     assert respuesta.status_code == 422
 
 
-def test_crear_alumno_con_promedio_cero_devuelve_400(cliente, datos_nuevo_alumno):
-    """AlumnoInSchema admite promedio 0; AlumnoSchema exige un mínimo de 1."""
+def test_crear_alumno_con_promedio_cero_devuelve_200(cliente, datos_nuevo_alumno):
+    """El promedio válido está en el rango 0–10, como en el resto de la lección."""
     # Preparar
     cuerpo = dict(datos_nuevo_alumno)
     cuerpo["promedio"] = 0
@@ -64,4 +64,5 @@ def test_crear_alumno_con_promedio_cero_devuelve_400(cliente, datos_nuevo_alumno
     respuesta = cliente.post("/api/1231268", json=cuerpo)
 
     # Verificar
-    assert respuesta.status_code == 400
+    assert respuesta.status_code == 200
+    assert respuesta.json()["promedio"] == 0
