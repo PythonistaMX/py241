@@ -14,13 +14,13 @@ def vuelca_base():
 @abc_alumnos.get("/<int:cuenta>")
 @abc_alumnos.output(AlumnoSchema)
 def despliega_alumno(cuenta):
-    return Alumno.query.get_or_404(cuenta)
+    return db.get_or_404(Alumno, cuenta)
 
 @abc_alumnos.delete("/<int:cuenta>")
 @abc_alumnos.output(AlumnoSchema)
 @login_required
 def elimina_alumno(cuenta):
-    alumno = Alumno.query.get_or_404(cuenta)
+    alumno = db.get_or_404(Alumno, cuenta)
     db.session.delete(alumno)
     db.session.commit()
     return alumno
@@ -46,7 +46,7 @@ def crea_alumno(cuenta, data):
 @abc_alumnos.input(AlumnoInSchema, arg_name='data')
 @login_required
 def sustituye_alumno(cuenta, data):
-    alumno = Alumno.query.get_or_404(cuenta)
+    alumno = db.get_or_404(Alumno, cuenta)
     db.session.delete(alumno)
     data["cuenta"] = cuenta
     nuevo_alumno = Alumno(**data)

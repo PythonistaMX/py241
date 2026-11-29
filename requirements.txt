@@ -5,8 +5,7 @@ nbformat==5.11.1
 nbclient==0.11.0
 ipython==9.19.1
 requests==2.34.2
-requests-oauthlib==2.0.0
-oauthlib==4.0.1
+httpx==0.29.0
 jsonschema==4.26.0
 pyyaml==6.0.4
 pydantic==2.14.4
@@ -27,3 +26,5 @@ email-validator==2.4.0
 bcrypt==5.0.0
 marshmallow==4.4.0
 psycopg2-binary==2.9.13
+# Pruebas (tests/)
+pytest==9.2.0
