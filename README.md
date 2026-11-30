@@ -14,15 +14,19 @@ Curso completo sobre diseño, desarrollo y consumo de APIs modernas utilizando P
 - **07. Swagger Tools** - Herramientas para documentación de APIs
 - **08. Postman** - Testing y desarrollo de APIs
 
+El cuaderno `00_cliente_api.ipynb` es el **cierre del curso**: se trabaja al final, no al inicio. El nombre del archivo no cambia.
+
 ### Desarrollo con Python
-- **09. El paquete requests** - Cliente HTTP para Python
-- **10. La clase requests.Session** - Manejo avanzado de sesiones
-- **11. requests-oauthlib** - Autenticación OAuth
+- **09. El paquete httpx** - Cliente HTTP para Python (`09_el_paquete_requests.ipynb`)
+- **10. El cliente httpx.Client** - Manejo de sesiones y estado (`10_la_clase_requests_session.ipynb`)
+- **11. OAuth 2 con httpx** - Autenticación OAuth (`11_requests_oauthlib.ipynb`)
 - **12. Introducción a YAML** - Formato alternativo de configuración
 - **14. Tipado estricto con Python** - Type hints y validación
 - **15. FastAPI** - Framework moderno para crear APIs
-- **16. Cliente API** - Desarrollo de clientes para consumir APIs
 - **17. GraphQL** - APIs basadas en queries
+
+### Cierre del curso
+- **00. Cliente de la API** (`00_cliente_api.ipynb`) - Se trabaja al final. Integra *httpx* (09), `httpx.Client` (10), YAML (12) y *OpenAPI* (04 y 15).
 
 ## 🚀 Proyectos de Ejemplo
 
@@ -62,6 +66,8 @@ El entorno de trabajo es **GitHub Codespaces** o un [contenedor de desarrollo](h
 2. En *VS Code*, abre el proyecto y elige **Reopen in Container**.
 
 También puedes clonar el repositorio, crear un entorno virtual e instalar `requirements.txt`.
+
+La API de ejemplo ya no usa `flask-user` (el paquete fue retirado de PyPI). El modelo de usuario usa `UserMixin` de *Flask-Login*; el flujo de autenticación del ejemplo sigue basado en la sesión, en `auth/`.
 
 La API de ejemplo `src/abc_alumnos/` lee `SECRET_KEY` y `SECURITY_PASSWORD_SALT` de variables de entorno (no van en el código). Copia `.env.example` a `.env` y trabaja con esa copia; `.env` no se confirma. Los valores de la plantilla son de muestra, solo para la lección.
 

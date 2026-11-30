@@ -1,5 +1,5 @@
 
-from pydantic import BaseModel, Field, PositiveInt
+from pydantic import BaseModel, ConfigDict, Field, PositiveInt
 from typing import Optional
 from enum import Enum
 
@@ -22,8 +22,7 @@ class Alumno(BaseModel):
     promedio: float = Field(ge=0, le=10)
     al_corriente: bool
 
-    class Config:
-        orm_mode = True
+    model_config = ConfigDict(from_attributes=True)
  
 
 class InAlumno(BaseModel):
@@ -35,5 +34,4 @@ class InAlumno(BaseModel):
     promedio: float = Field(ge=0, le=10)
     al_corriente: bool  
 
-    class Config:
-        orm_mode = True
+    model_config = ConfigDict(from_attributes=True)
