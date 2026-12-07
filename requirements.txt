@@ -11,7 +11,7 @@ pyyaml==6.0.4
 pydantic==2.14.4
 python-dotenv==1.2.4
 # Comprobación de tipos en el cuaderno 14 (nb_mypy requiere mypy 1.x)
-mypy==1.20.2
+mypy==2.4.1
 nb_mypy==1.0.6
 # FastAPI (src/fast_api y cuaderno 15)
 fastapi==0.165.0
