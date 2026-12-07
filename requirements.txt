@@ -15,7 +15,7 @@ mypy==1.20.2
 nb_mypy==1.0.6
 # FastAPI (src/fast_api y cuaderno 15)
 fastapi==0.165.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 sqlalchemy==2.1.9
 # API de ejemplo abc_alumnos (Flask / APIFlask)
 flask==3.1.3
