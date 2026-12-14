@@ -17,6 +17,10 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    # mypy se queda en 1.x: nb_mypy (cuadernos de tipado) exige mypy 1.x.
+    ignore:
+      - dependency-name: "mypy"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
