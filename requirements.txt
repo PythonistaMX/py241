@@ -1,5 +1,5 @@
 # Entorno del curso py241 (Python 3.12)
-jupyterlab==4.6.7
+jupyterlab==4.7.0
 ipykernel==7.4.0
 nbformat==5.11.1
 nbclient==0.11.0
@@ -7,15 +7,15 @@ ipython==9.19.1
 requests==2.34.2
 httpx==0.29.0
 jsonschema==4.26.0
-pyyaml==6.0.4
+pyyaml==6.0.5
 pydantic==2.14.4
 python-dotenv==1.2.4
 # Comprobación de tipos en el cuaderno 14 (nb_mypy requiere mypy 1.x)
 mypy==1.20.2
 nb_mypy==1.0.6
 # FastAPI (src/fast_api y cuaderno 15)
-fastapi==0.165.2
-uvicorn==0.55.0
+fastapi==0.168.3
+uvicorn==0.58.0
 sqlalchemy==2.1.10
 # API de ejemplo abc_alumnos (Flask / APIFlask)
 flask==3.1.3
